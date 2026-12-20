@@ -1,0 +1,54 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bento Lab — бенто-торты в Бишкеке</title><meta name="theme-color" content="#ac0916"><meta name="robots" content="noindex"><link rel="icon" href="logo.png"><link rel="preload" href="comforter-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body>
+<main>
+<section class="hero"><canvas id="silk" aria-hidden="true"></canvas>
+<div class="stage"><img id="dessert" src="turn/0-0.webp" width="1248" height="1248" alt="Красный бархат с ягодами и тремя свечами" fetchpriority="high"><canvas id="turntable" hidden aria-hidden="true" width="832" height="832"></canvas><canvas id="light" aria-hidden="true"></canvas><button id="wicks" tabindex="-1" aria-hidden="true"></button></div><p id="featured" aria-live="polite"><small>01 / 03</small> <span>Красный бархат</span></p>
+<header><a href="#" class="logo"><img src="white.png" alt="Bento Lab"></a><nav><a href="#menu">Витрина</a><a href="#taste">Начинки · 3D</a><a href="#about">Обо мне</a><a href="#faq">Доставка</a><a href="#contacts">Контакты</a></nav><button class="order solid">Собрать торт ↗</button><button id="burger" aria-label="Меню" aria-expanded="false">☰</button></header>
+<h1><img src="white.png" alt="Bento Lab" width="763" height="761"></h1>
+<div class="ritual">
+ <button id="writeCard"><span>Торт вместо<br>открытки</span><b><svg viewBox="0 0 24 24"><path d="m4 16 12-12q2-2 4 0t0 4L8 20l-5 1zM14 6l4 4M4 16l4 4"/></svg>Своя надпись</b></button>
+ <button id="wish"><span>Загадайте<br>желание</span><b><svg viewBox="0 0 24 24"><path d="M2 8h12a3 3 0 1 0-3-3M4 12h15a2.5 2.5 0 1 0-2.5-2.5M2 16h11a3 3 0 1 1-3 3"/></svg><em>Задуть свечи</em></b></button>
+</div>
+<p class="place">Лаборатория бенто-тортов<br>Бишкек · Доставка по городу</p>
+<a class="down" href="#menu">К витрине ↓</a>
+</section>
+<section id="menu">
+<div class="sectiontitle"><small>Бишкек · ручная работа</small><h2>Сладкая <em>витрина</em></h2></div>
+<div id="show"><div id="shot"><canvas width="900" height="900" aria-label="Фотография десерта"></canvas></div><div class="listing"><div class="pager"><button aria-label="Предыдущий десерт">←</button><output id="counter"></output><button aria-label="Следующий десерт">→</button></div><div id="choices"></div><div aria-live="polite" id="servings"></div><button class="solid" id="buy"></button></div></div>
+</section>
+<section id="taste"><div class="copy"><div class="labhead"><div><small>Bento Lab · 01 / 03</small><h2>Что <em>внутри?</em></h2></div></div><div id="info" aria-live="polite"></div><div class="labfoot"><div id="variants"></div><button class="solid order">Хочу этот вкус ↗</button></div></div><div id="viewer"><canvas id="object" aria-label="Трёхмерная модель торта" role="img"></canvas><div id="marks"></div></div><p class="labhint">Веди влево или вправо · Нажми на цифру, чтобы приблизить слой</p><div class="labtools"><button id="whole">Целиком</button><input type="range" min="0" max="100" value="0" id="amount" aria-label="Раздвинуть слои"><button id="apart">По слоям</button></div><button id="replay" type="button">↻ Повторить</button><div hidden id="flavours"></div></section>
+<section id="about"><figure><img src="kitchen.webp" loading="lazy" alt="Украшение торта вручную"><figcaption>На кухне Bento Lab ♡</figcaption></figure>
+<div><img src="bowl.png" alt=""><h2>Я — <em>Алина</em></h2><p>Я основала Bento Lab и создала курс по бенто-тортам.</p><p>Первый торт я испекла маме на день рождения. Пока выводила кремом «Люблю», дважды переделала букву «ю». Мама до сих пор хранит фотографию.</p><p>Сегодня в моей мастерской на Токтогула на тортах появляются ваши семейные шутки, признания и важные даты.</p><i>Алина</i></div></section>
+<section id="faq"><img class="bike" src="delivery.png" alt=""><small>Доставка и самовывоз</small><h2>Важные <em>мелочи</em></h2>
+<details><summary>За сколько дней лучше заказать?</summary><p>Обычно за 2–3 дня. Если нужен большой торт со сложным декором, лучше обсудить его за неделю.</p></details>
+<details><summary>Как забрать десерт?</summary><p>По договорённости торт можно забрать в мастерской по адресу г. Бишкек, ул. Токтогула, 125. Ещё я доставляю десерты по Бишкеку. Стоимость доставки зависит от адреса и рассчитывается отдельно.</p></details>
+<details><summary>Можно добавить свою надпись?</summary><p>Да, короткая надпись входит в стоимость торта. В конструкторе можно сразу примерить её на макете.</p></details>
+<details><summary>Что делать, если у гостя аллергия?</summary><p>Заранее уточните состав. На кухне используются орехи, яйца, молочные продукты и мука. Полное отсутствие следов аллергенов гарантировать нельзя.</p></details></section>
+</main><footer id="contacts" aria-label="Контакты Bento Lab">
+<img src="white.png" alt="Bento Lab — лаборатория бенто-тортов" width="135" height="135">
+<address>
+<div><small>Мастерская</small><p>г. Бишкек, ул. Токтогула, 125</p><p>Ежедневно 10:00–20:00</p><p>Доставка по городу</p></div>
+<div><small>Связаться с Алиной</small>
+<a href="tel:+996555000123">+996 (555) 000-123</a>
+<a href="https://wa.me/996555000123" target="_blank" rel="noopener noreferrer">WhatsApp&nbsp;↗︎</a></div>
+<div><small>Bento Lab в сети</small>
+<a href="https://www.instagram.com/bentolab.kg/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @bentolab.kg">@bentolab.kg&nbsp;↗︎</a>
+<a href="https://taplink.cc/bentolab.kg" target="_blank" rel="noopener noreferrer">taplink.cc/bentolab.kg&nbsp;↗︎</a></div>
+</address>
+<button class="solid order">Собрать заказ&nbsp;↗︎</button>
+<small>Демонстрационный проект VEZIRON. Цены примерные. Заказы не принимаются.</small></footer>
+<dialog><button id="close" aria-label="Закрыть">×</button><form><h2>Ваш <em>десерт</em></h2>
+<div class="preview"><div id="model"><strong></strong></div></div>
+<label>Размер и количество<select id="size"></select></label><label>Начинка<select id="flavor"></select></label>
+<label>Оформление<select id="decor"><option value="0">Белый крем</option><option value="150">Розовый крем и сердечки · +150 сом</option><option value="250">Вишни и бантики · +250 сом</option></select></label>
+<label id="words">Надпись на торте<input id="note" placeholder="Например, «Люблю!»" maxlength="28"></label>
+<label>Дата<input type="date" id="date"></label><label>Получение<select id="way"><option>Самовывоз · ул. Токтогула, 125</option><option>Доставка по Бишкеку</option></select></label>
+<h3>Итого <output id="price"></output></h3><small>Демо · без учёта доставки</small><button type="submit" class="solid">Скопировать заявку</button><textarea hidden readonly aria-label="Заявка" rows="6"></textarea><div role="status"></div></form></dialog>
+<dialog id="post" aria-labelledby="cardtitle">
+<button id="dismiss" aria-label="Закрыть открытку">×</button>
+<h2 id="cardtitle">Ваша надпись</h2>
+<div class="paper"><div><img src="berry.png" alt=""><output id="letter"></output><i>Bento Lab</i></div></div>
+<form id="message"><label for="phrase">Надпись на торте</label><output id="limit"></output>
+<input id="phrase" maxlength="28" placeholder="Например, «Ты моё счастье»" autocomplete="off" required>
+<div class="ideas"><button type="button">Люблю тебя</button><button type="button">С днём рождения!</button><button type="button">Ты мой космос</button></div>
+<button type="submit" class="solid">На торт ↗</button></form></dialog>
+<script src="app.js"></script><script src="motion.js"></script><script src="positions.js"></script><script src="wish.js"></script></body></html>
